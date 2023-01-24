@@ -2,8 +2,9 @@
 
 Op vrijdag 16 december hebben we een User Test uitgevoerd op de website. 
 
-## Scenario
-Het scenario dat ik heb laten testen is: 
+## Scenario 
+
+De twee scenario's die ik heb laten testen zijn: 
 "Een ontwikkelaar komt op de website met als doel om zijn of haar website up te daten naar minimale toegankeijkheidseisen".
 
 "Een ontwikkelaar komt op de website met als doel om de checklist in te vullen en te zien welke richtlijnen er gevolgd moeten worden voor een minimale toegankelijkheid op de website.".
